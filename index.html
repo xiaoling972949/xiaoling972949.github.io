@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal academic homepage — CSI205TC Networking and Distributed Computing coursework.">
+  <title>Yanhong Guo · Personal Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav__brand" href="#top">AC<span>.</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="visually-hidden">Toggle menu</span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">
+            <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">Networking · Distributed Computing · Big Data</p>
+        <h1 class="hero__title">Hi, I'm <span class="accent">Yanhong Guo</span>.</h1>
+        <p class="hero__lead">
+          A student at Xi'an Jiaotong-Liverpool University, in the Academy of AIAT.
+          This semester I am taking CSI205TC Networking and Distributed Computing, and I
+          build small distributed systems to understand how the large ones work — sockets,
+          MapReduce, HDFS and Spark.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#projects">See my work</a>
+          <a class="button button--ghost" href="https://github.com/xiaoling972949" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <h2 class="section__title"><span class="section__index">01</span> About</h2>
+      <div class="section__body about">
+        <div class="about__text">
+          <p>
+            I am in my third year of a BEng programme, and this semester I am taking
+            <strong>CSI205TC Networking and Distributed Computing</strong>. The module walks
+            from the top of the network stack down to the link layer, and then turns to the
+            systems that process data too large for one machine.
+          </p>
+          <p>
+            What I enjoy most is the part where theory becomes measurable: capture a TCP
+            handshake in Wireshark, watch a reducer wait for the slowest mapper, or compare a
+            word-count job across Hadoop and Spark. Numbers beat intuition.
+          </p>
+          <p>
+            Outside coursework I read about storage systems and occasionally break my own
+            home lab cluster.
+          </p>
+        </div>
+
+        <aside class="about__facts">
+          <h3 class="about__facts-title">At a glance</h3>
+          <dl class="facts">
+            <dt>Programme</dt><dd>BEng, Year 3</dd>
+            <dt>Academy</dt><dd>AIAT, XJTLU (Taicang)</dd>
+            <dt>Currently</dt><dd>CSI205TC Networking &amp; Distributed Computing</dd>
+            <dt>Tools</dt><dd>Python · Java · Spark · Hadoop · Wireshark</dd>
+            <dt>Interests</dt><dd>Distributed systems, data engineering</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <h2 class="section__title"><span class="section__index">02</span> Projects</h2>
+      <p class="section__lead">Work completed for CSI205TC and related courses.</p>
+
+      <div class="cards">
+        <article class="card">
+          <p class="card__tag">Socket programming</p>
+          <h3 class="card__title">Video streaming over TCP and UDP</h3>
+          <p class="card__text">
+            Two Python clients that send JPEG frames to a receiver over a socket — one over a
+            reliable TCP byte stream, one over unreliable UDP datagrams — with length-prefixed
+            framing and a Wireshark comparison of both.
+          </p>
+          <ul class="card__meta">
+            <li>Python</li><li>OpenCV</li><li>Wireshark</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="card__tag">Distributed data</p>
+          <h3 class="card__title">Word count: MapReduce and Spark</h3>
+          <p class="card__text">
+            The same word-counting job written as a Hadoop MapReduce program and as a Spark
+            job, run on a four-node cluster, then compared on implementation effort,
+            execution flow and measured running time.
+          </p>
+          <ul class="card__meta">
+            <li>Hadoop</li><li>Spark</li><li>HDFS</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="card__tag">Machine learning</p>
+          <h3 class="card__title">Classification with Spark MLlib</h3>
+          <p class="card__text">
+            A complete Spark MLlib workflow: load and explore a dataset, build the feature
+            vector, train a classifier, then evaluate it with accuracy, macro F1 and a
+            confusion matrix.
+          </p>
+          <ul class="card__meta">
+            <li>Spark MLlib</li><li>Python</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2 class="section__title"><span class="section__index">03</span> Skills</h2>
+
+      <div class="skills">
+        <div class="skill-group">
+          <h3 class="skill-group__title">Networking</h3>
+          <ul class="chips">
+            <li class="chip">TCP / UDP</li>
+            <li class="chip">HTTP &amp; DNS</li>
+            <li class="chip">Subnetting &amp; DHCP</li>
+            <li class="chip">Wireshark</li>
+            <li class="chip">TLS</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Distributed systems</h3>
+          <ul class="chips">
+            <li class="chip">HDFS</li>
+            <li class="chip">MapReduce</li>
+            <li class="chip">YARN</li>
+            <li class="chip">Spark RDD</li>
+            <li class="chip">Linux</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Languages</h3>
+          <ul class="chips">
+            <li class="chip">Python</li>
+            <li class="chip">Java</li>
+            <li class="chip">SQL</li>
+            <li class="chip">HTML / CSS / JS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <h2 class="section__title"><span class="section__index">04</span> Contact</h2>
+      <p class="section__lead">
+        The fastest way to reach me is email. I usually reply within a day.
+      </p>
+      <ul class="contact-list">
+        <li><span class="contact-list__label">Email</span>
+          <a href="mailto:Yanhong.Guo2402@student.xjtlu.edu.cn">Yanhong.Guo2402@student.xjtlu.edu.cn</a></li>
+        <li><span class="contact-list__label">GitHub</span>
+          <a href="https://github.com/xiaoling972949" target="_blank" rel="noopener">github.com/xiaoling972949</a></li>
+        <li><span class="contact-list__label">Location</span>
+          <span>Taicang, Jiangsu, China</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Yanhong Guo. Built by hand for CSI205TC Coursework, Question 2.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
